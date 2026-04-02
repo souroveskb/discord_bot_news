@@ -1,0 +1,14 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+requests>=2.31.0
+feedparser>=6.0.0
+newspaper3k>=0.2.8
+duckduckgo-search>=6.0.0
+scikit-learn>=1.3.0
+
+# ── LLM Providers (install the one(s) you need) ──────────────────────────────
+anthropic>=0.39.0        # Claude
+openai>=1.50.0           # OpenAI
+google-generativeai>=0.8.0  # Gemini
+
+# ── News API (optional, requires free key from newsapi.org) ──────────────────
+newsapi-python>=0.2.7
